@@ -1,0 +1,15 @@
+# 노트북 실행 중 생기는 파일
+.ipynb_checkpoints/
+__pycache__/
+
+# 대용량 데이터와 가중치: 노트북이 다시 받거나 만들어요
+checkpoints/
+data/
+features/
+models/
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.zst
+*.bag
